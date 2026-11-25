@@ -7,8 +7,8 @@
 > Commandes :
 >
 > - récupérer le contenu du projet (utilisation d'une action)  
-> `- name: Checkout code \
->    uses: actions/checkout@v7 `
+> `- name: Checkout code`\
+> `   uses: actions/checkout@v7 `
 >
 > - `make build`\
 >   Compile `src/sysinfo.c` en `bin/sysinfo` (cible du Makefile)
