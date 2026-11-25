@@ -7,7 +7,7 @@
 > Commandes :
 >
 > - récupérer le contenu du projet (utilisation d'une action)  
-> `- name: Checkout code
+> `- name: Checkout code   
 >  uses: actions/checkout@v7 `
 >
 > - `make build`\
