@@ -45,4 +45,3 @@ jobs:
 
 ---
 
-[Accueil](Home) · [Étape 2 – Compiler uniquement si le lint est correct](Étape-2-Compiler-uniquement-si-le-lint-est-correct) →
