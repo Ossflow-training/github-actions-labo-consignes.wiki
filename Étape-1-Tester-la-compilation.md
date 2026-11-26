@@ -41,4 +41,5 @@ jobs:
         steps:
             - uses: actions/checkout@v7
             - name: Compilation
-              run: make build```
+              run: make build
+```
