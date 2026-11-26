@@ -31,6 +31,17 @@
 
 ## Proposition de correction
 
+```yaml
+name: "CI for sysinfo C project"
+on: push
+
+jobs:
+    sysinfo_build:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v7
+            - name: Compilation
+              run: make build```
 
 ---
 
